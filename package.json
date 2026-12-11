@@ -1,0 +1,12 @@
+{
+  "name": "olah-9router",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "aktif": "node scripts/sync-aktif.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}
