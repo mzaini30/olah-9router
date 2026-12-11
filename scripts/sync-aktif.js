@@ -7,7 +7,7 @@ const DATA_DIR = process.env.APPDATA
   ? path.join(process.env.APPDATA, '9router')
   : path.join(os.homedir(), '.9router');
 const DB_PATH = process.env.NINE_ROUTER_DB || path.join(DATA_DIR, 'db', 'data.sqlite');
-const API_URL = process.env.NINE_ROUTER_URL || 'http://127.0.0.1:20130/v1/models';
+const API_URL = process.env.NINE_ROUTER_URL || 'http://127.0.0.1:20128/v1/models';
 const CHAT_URL = process.env.NINE_ROUTER_CHAT_URL || API_URL.replace(/\/models$/, '/chat/completions');
 const TIMEOUT_MS = Number(process.env.NINE_ROUTER_TIMEOUT_MS) || 15000;
 const CONCURRENCY = Number(process.env.NINE_ROUTER_CONCURRENCY) || 8;
