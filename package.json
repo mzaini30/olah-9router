@@ -1,7 +1,9 @@
 {
-  "name": "olah-9router",
-  "private": true,
+  "name": "9router-aktif",
   "version": "1.0.0",
+  "bin": {
+    "aktif": "scripts/sync-aktif.js"
+  },
   "scripts": {
     "aktif": "node scripts/sync-aktif.js",
     "test": "node --test"
